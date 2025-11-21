@@ -5,7 +5,7 @@ class Produto:
         self.estoque = estoque
 
     def __str__(self):
-        return f"{self.nome} - R${self.preco:.2f} (Estoque: {self.estoque})"
+        return f"{self.nome} - R${self.preco:.2f} | Estoque atual: {self.estoque}"
 
     def repor(self, quantidade: int):
         if quantidade > 0:
@@ -17,6 +17,10 @@ class Produto:
             return True
         return False
 
-    def aplicar_desconto(self, percentual: float):
-        if 0 < percentual < 100:
-            self.preco *= (1 - percentual / 100)
+    def aplicar_desconto(self, percentual: float, limite: float = 50):
+        if percentual < 0:
+            return
+        if percentual > limite:
+            percentual = limite
+        self.preco *= (1 - percentual / 100)
+
