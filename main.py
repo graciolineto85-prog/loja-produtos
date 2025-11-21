@@ -12,10 +12,10 @@ def main():
     print("\nVendendo 2 teclados...")
     if produto1.vender(2):
         print("Venda realizada com sucesso!")
-        registrar_log("Venda de 2 teclados realizada com sucesso.")
+        registrar_log("Venda de '2' teclados realizada com sucesso.")
     else:
         print("Estoque insuficiente.")
-        registrar_log("Falha ao vender 2 teclados: estoque insuficiente.")
+        registrar_log("Falha ao vender '2' teclados: estoque insuficiente.")
     
     produto1.aplicar_desconto(10)
 
