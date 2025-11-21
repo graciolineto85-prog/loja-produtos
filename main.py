@@ -13,6 +13,8 @@ def main():
         print("Venda realizada com sucesso!")
     else:
         print("Estoque insuficiente.")
+    
+    produto1.aplicar_desconto(10)
 
 if __name__ == "__main__":
     main()

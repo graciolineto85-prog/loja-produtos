@@ -16,3 +16,7 @@ class Produto:
             self.estoque -= quantidade
             return True
         return False
+
+    def aplicar_desconto(self, percentual: float):
+        if 0 < percentual < 100:
+            self.preco *= (1 - percentual / 100)
